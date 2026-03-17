@@ -1,0 +1,38 @@
+export const LANGUAGES = [
+  { code: 'hi', name: 'Hindi', native: 'हिन्दी' },
+  { code: 'en-IN', name: 'Indian English', native: 'English (India)' },
+  { code: 'pa', name: 'Punjabi', native: 'ਪੰਜਾਬੀ' },
+  { code: 'te', name: 'Telugu', native: 'తెలుగు' },
+  { code: 'ml', name: 'Malayalam', native: 'മലയാളം' },
+  { code: 'bn', name: 'Bengali', native: 'বাংলা' },
+  { code: 'gu', name: 'Gujarati', native: 'ગુજરાતી' },
+  { code: 'as', name: 'Assamese', native: 'অসমীয়া' },
+  { code: 'kn', name: 'Kannada', native: 'ಕನ್ನಡ' },
+  { code: 'ta', name: 'Tamil', native: 'தமிழ்' },
+  { code: 'mr', name: 'Marathi', native: 'मराठी' },
+  { code: 'ur', name: 'Urdu', native: 'اردو' },
+  { code: 'hne', name: 'Haryanvi', native: 'हरियाणवी' }, // ISO code approximation
+  { code: 'bho', name: 'Bhojpuri', native: 'भोजपुरी' },
+  { code: 'mai', name: 'Maithili', native: 'मैथिली' },
+  { code: 'chg', name: 'Chhattisgarhi', native: 'छत्तीसगढ़ी' },
+  { code: 'ne', name: 'Nepali', native: 'नेपाली' },
+  { code: 'or', name: 'Odia', native: 'ଓଡ଼ିଆ' },
+  { code: 'tcy', name: 'Tulu', native: 'ತುಳು' },
+  { code: 'ks', name: 'Kashmiri', native: 'कश्मीरी / کشميري' },
+  { code: 'sd', name: 'Sindhi', native: 'सिंधी / سنڌي' },
+  { code: 'mni', name: 'Manipuri', native: 'ꯃꯩꯇꯩꯂꯣꯟ' },
+  { code: 'doi', name: 'Dogri', native: 'डोगरी' },
+  { code: 'sat', name: 'Santhali', native: 'संथाली' },
+];
+
+export const NUDGES: Record<string, string> = {
+  hi: 'थोड़ा और विस्तार से लिखें',
+  'en-IN': 'Add more details for better quality',
+  pa: 'ਥੋੜਾ ਹੋਰ ਵੇਰਵਾ ਸ਼ਾਮਲ ਕਰੋ',
+  te: 'మరిన్ని వివరాలను జోడించండి',
+  ml: 'കൂടുതൽ വിവരങ്ങൾ ചേർക്കുക',
+  bn: 'আরও বিস্তারিত যোগ করুন',
+  gu: 'વધુ વિગતો ઉમેરો',
+  ta: 'கூடுதல் விவரங்களைச் சேர்க்கவும்',
+  mr: 'अधिक माहिती जोडा',
+};
